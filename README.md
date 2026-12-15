@@ -27,6 +27,8 @@ another CSV from the sidebar.
 - Replace the bundled dataset by uploading a CSV in the sidebar.
 - Open the **Resources** page in the Streamlit navigation to access the original
   [FAIR calculator](https://orgtools.shinyapps.io/FAIR/).
+- Open **Resources > How-to guide** in the Streamlit navigation for setup,
+  interpretation, troubleshooting, and limitations.
 
 The supplied synthetic applicant dataset contains `gender`, `race_ethnicity`,
 `age_group`, `minority_group`, `qualified`, and `selected` fields. The dashboard
