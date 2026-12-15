@@ -6,7 +6,7 @@ import streamlit as st
 
 
 DEFAULT_DATA_PATH = (
-    Path(__file__).parent / "data" / "FAIR_Synthetic_Applicant_Data_2.csv"
+    Path(__file__).parent.parent / "data" / "FAIR_Synthetic_Applicant_Data_2.csv"
 )
 
 st.set_page_config(
